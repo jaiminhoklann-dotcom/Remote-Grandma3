@@ -1,0 +1,4 @@
+plugins { id 'com.android.application' }
+android { namespace 'com.ma3.remote'; compileSdk 35
+ defaultConfig { applicationId 'com.ma3.remote'; minSdk 23; targetSdk 34; versionCode 18; versionName '1.8' }
+}
